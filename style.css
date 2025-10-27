@@ -1,0 +1,59 @@
+* {
+  font-family: Arial, sans-serif;     /* Fonte padrão para todo o site */
+  box-sizing: border-box;             /* Inclui padding e border na largura e altura totais */
+  margin: 0;                          /* Remove margens padrão */
+  padding: 0;                         /* Remove espaçamentos padrão */
+  
+}
+body {
+  background-color:#a9c17d;         /* Cor de fundo suave */
+  line-height: 1.6;                   /* Espaçamento entre linhas */
+}
+
+.titulo-destaque {
+  color: #556B2F;
+  font-size: 1.4em;
+  text-align: center;
+  margin: 100px 0;    
+ border-radius: 50px;                           /* Espaçamento superior e inferior */
+ padding: 40px;                                 /* Bordas arredondadas */
+ box-shadow: 0  4px 6px rgba(0, 0, 0, 0.3);   /* Sombra suave */
+ margin-bottom:10px ;                           /* Espaçamento inferior */  
+  background-color:#341a02;
+  
+ 
+
+                                        
+
+}
+header {
+  display: flex;                             /* Coloca tudo na mesma linha */
+                                           
+  justify-content: space-between;                /* Deixa o título de um lado e o menu do outro */
+                                          
+  align-items: center;                         /* Alinha verticalmente */
+                                       
+  padding: 10px 20px;
+  background-color: #30601c;                    /* Cor de fundo do cabeçalho */
+                                         
+  color: #e5d2c4;                              /* Cor do texto */
+                                           
+}
+
+nav ul {
+  list-style: none;
+                                             /* Remove os marcadores */
+  margin: 0;
+  padding: 0;
+  display: flex;
+                                        /* Deixa os itens do menu lado a lado */
+  gap: 20px;
+                                    /* Espaçamento entre os links */
+}
+
+nav a {
+  text-decoration: none;
+  color: #e5d2c4;
+  font-weight: bold;
+  
+}
